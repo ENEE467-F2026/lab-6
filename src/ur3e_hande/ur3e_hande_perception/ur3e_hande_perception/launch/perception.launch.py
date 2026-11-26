@@ -72,7 +72,10 @@ def generate_launch_description():
         arguments=['-d', rviz_config]
     )
 
+    # Edit the below nodes for each specific Workstation
+
     # static tf broadcaster
+    # simulated table height
     static_tf_node_1 = Node(
             package='tf2_ros',
             executable='static_transform_publisher',
@@ -89,6 +92,7 @@ def generate_launch_description():
             condition=IfCondition(
                 PythonExpression(["'", base_frame, "' == 'base_link'"])
             ),
+            # base_link calibration
             arguments=[
                 '--x', '0.58', '--y', '0.533', '--z', '0.467',
                 '--yaw', '-3.14', '--pitch', '0.32', '--roll',
