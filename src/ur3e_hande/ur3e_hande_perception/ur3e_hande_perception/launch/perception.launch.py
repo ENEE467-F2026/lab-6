@@ -80,7 +80,7 @@ def generate_launch_description():
             package='tf2_ros',
             executable='static_transform_publisher',
             arguments=[
-                '--x', '0.0', '--y', '0.0', '--z', '0.7',
+                '--x', '0.0', '--y', '0.0', '--z', '0.0',
                 '--yaw', '0', '--pitch', '0.0', '--roll',
                 '0', '--frame-id', 'world', '--child-frame-id', 'base_link']
         )
@@ -92,7 +92,7 @@ def generate_launch_description():
             condition=IfCondition(
                 PythonExpression(["'", base_frame, "' == 'base_link'"])
             ),
-            # base_link calibration
+            # base_link calibration : Edit the following lines
             arguments=[
                 '--x', '0.58', '--y', '0.533', '--z', '0.467',
                 '--yaw', '-3.14', '--pitch', '0.32', '--roll',
