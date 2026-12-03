@@ -18,10 +18,10 @@ import cv2
 # Configuration: edit to match your markers
 # ----------------------------------------------------------------------------
 ARUCO_DICT = cv2.aruco.DICT_4X4_50
-MARKER_LENGTH = 0.0971  # metres. MEASURE the printed black square with calipers!
+MARKER_LENGTH = 0.10  # metres. MEASURE the printed black square with calipers
 # Anchor tags (calib_anchors.py): the alignment cross sits diagonally outside corner 0, at
 # (-(0.5 + a) L, +(0.5 + a) L) in the marker frame. Printed by generate_markers.py --anchors.
-ANCHOR_OFFSET = 0.3781
+ANCHOR_OFFSET = 0.40
 
 # ROS frame conventions
 # ur_description: base_link -> base is a 180 deg rotation about z (ur_rtde / pendant use "base")
